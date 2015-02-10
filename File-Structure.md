@@ -4,7 +4,7 @@ There are two file directory structures of which to be aware. There is a *framew
 This is the guts of the framework. If you are using Bower to pull Humble Kit into your application, you can typically find these files at `vendor/assets/bower_components/humblekit/`
 
 ```
-stylesheets
+stylesheets/
 ├── base/
 | |
 | ├── _mixins.scss
@@ -37,7 +37,7 @@ stylesheets
 This is a suggested file organization when developing a new internal application. App-specific stylesheets should go under `site/`, organized in whatever way best suits the application (e.g. `site/modules/` is a good way to organize reusable UI elements)
 
 ```
-stylesheets
+stylesheets/
 ├── site/
 | |
 | ├── _colors.scss (declare app-specific color variables here)
