@@ -1,5 +1,3 @@
-## File structure
-
 There are two file directory structures of which to be aware. There is a *framework* directory structure and a *common application* directory structure.
 
 ### The framework directory structure:
