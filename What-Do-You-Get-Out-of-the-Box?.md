@@ -1,4 +1,3 @@
-## What do you get out-of-the-box?
 ### Base
 Base styles affect all parts of every application that uses the framework. They help setup the browser and support the other parts of the framework.
 
